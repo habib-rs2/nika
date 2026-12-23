@@ -1,0 +1,18 @@
+name = "building-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# npx wrangler d1 create building
+# npx wrangler d1 execute building --remote --file=schema.sql
+# npx wrangler deploy
+[[d1_databases]]
+binding = "DB"
+database_name = "building"
+database_id = "REPLACE_WITH_ID"
+
+[triggers]
+crons = ["35 20 * * *"] # 00:05 Tehran
+
+# npx wrangler secret put MANAGER_TOKEN
+# npx wrangler secret put GITHUB_TOKEN
+# npx wrangler secret put GITHUB_REPO   (owner/name, PRIVATE repo)

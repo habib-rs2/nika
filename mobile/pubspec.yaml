@@ -1,0 +1,32 @@
+name: building_app
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.0
+  shared_preferences: ^2.2.0
+  shamsi_date: ^1.1.0
+  lucide_icons_flutter: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # Put your licensed font files in assets/fonts/ before building.
+  fonts:
+    - family: IranYekan
+      fonts:
+        - asset: assets/fonts/IRANYekanWeb-Regular.ttf
+        - asset: assets/fonts/IRANYekanWeb-Bold.ttf
+          weight: 700
+
+# First build (inside mobile/):
+#   flutter create --platforms=android .
+#   add to android/app/src/main/AndroidManifest.xml, above <application>:
+#     <uses-permission android:name="android.permission.INTERNET"/>
+#   flutter build apk --release --dart-define=API_URL=https://building-api.YOURNAME.workers.dev
