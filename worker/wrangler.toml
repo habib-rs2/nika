@@ -8,7 +8,7 @@ compatibility_date = "2026-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "building"
-database_id = "REPLACE_WITH_ID"
+database_id = "3cc1dd65-5804-4786-8379-9d07b187baea"
 
 [triggers]
 crons = ["35 20 * * *"] # 00:05 Tehran
